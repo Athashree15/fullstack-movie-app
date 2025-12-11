@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: fullstack-movie-app-backend
+    env: node
+    repo: https://github.com/Athashree15/fullstack-movie-app
+    region: oregon
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && node app.js

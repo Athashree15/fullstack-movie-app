@@ -1,0 +1,17 @@
+{
+  "name": "fullstack-movie-app",
+  "plugins": [
+    {
+      "name": "mysql",
+      "options": {}
+    }
+  ],
+  "services": [
+    {
+      "name": "backend",
+      "startCommand": "npm run start",
+      "buildCommand": "npm install",
+      "path": "backend"
+    }
+  ]
+}
